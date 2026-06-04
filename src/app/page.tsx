@@ -92,12 +92,12 @@ export default function Home() {
           </div>
           <div>
             <h1 className="text-base font-extrabold text-slate-900 tracking-tight flex items-center gap-1.5">
-              Antigravity Resume Builder
+              HK Resume Builder
               <span className="text-[10px] font-bold bg-indigo-50 text-indigo-600 px-2 py-0.5 rounded-full border border-indigo-100">
                 v1.0
               </span>
             </h1>
-            <p className="text-xs text-slate-500 font-medium">Create a beautiful, ATS-ready resume in minutes</p>
+            <p className="text-xs text-slate-500 font-medium">Make your resume and get it in PDF format</p>
           </div>
         </div>
 
@@ -112,11 +112,10 @@ export default function Home() {
                   setActiveTemplate(t);
                   success(`Switched to ${t.charAt(0).toUpperCase() + t.slice(1)} layout`);
                 }}
-                className={`px-3 py-1.5 rounded-lg text-xs font-bold capitalize transition-all duration-200 ${
-                  activeTemplate === t
-                    ? 'bg-white text-indigo-600 shadow-sm'
-                    : 'text-slate-550 hover:text-slate-900'
-                }`}
+                className={`px-3 py-1.5 rounded-lg text-xs font-bold capitalize transition-all duration-200 ${activeTemplate === t
+                  ? 'bg-white text-indigo-600 shadow-sm'
+                  : 'text-slate-550 hover:text-slate-900'
+                  }`}
               >
                 {t}
               </button>
@@ -189,22 +188,20 @@ export default function Home() {
         <div className="lg:hidden flex bg-slate-200/60 p-1 rounded-2xl border border-slate-200 w-full mb-1">
           <button
             onClick={() => setMobileTab('editor')}
-            className={`flex-1 flex items-center justify-center gap-1.5 py-2.5 rounded-xl text-xs font-bold transition-all ${
-              mobileTab === 'editor'
-                ? 'bg-white text-indigo-600 shadow-sm border border-slate-200/50'
-                : 'text-slate-500'
-            }`}
+            className={`flex-1 flex items-center justify-center gap-1.5 py-2.5 rounded-xl text-xs font-bold transition-all ${mobileTab === 'editor'
+              ? 'bg-white text-indigo-600 shadow-sm border border-slate-200/50'
+              : 'text-slate-500'
+              }`}
           >
             <Edit className="w-4 h-4" />
             Editor
           </button>
           <button
             onClick={() => setMobileTab('preview')}
-            className={`flex-1 flex items-center justify-center gap-1.5 py-2.5 rounded-xl text-xs font-bold transition-all ${
-              mobileTab === 'preview'
-                ? 'bg-white text-indigo-600 shadow-sm border border-slate-200/50'
-                : 'text-slate-500'
-            }`}
+            className={`flex-1 flex items-center justify-center gap-1.5 py-2.5 rounded-xl text-xs font-bold transition-all ${mobileTab === 'preview'
+              ? 'bg-white text-indigo-600 shadow-sm border border-slate-200/50'
+              : 'text-slate-500'
+              }`}
           >
             <Eye className="w-4 h-4" />
             Live Preview

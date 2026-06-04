@@ -1,4 +1,4 @@
-# Antigravity Resume Builder
+# hk Resume Builder
 
 A modern, production-ready, high-aesthetic **Resume Builder** web application built using **Next.js 16+ (App Router)**, **React 19**, **TypeScript**, **Zustand**, and **Tailwind CSS**.
 
